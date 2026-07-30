@@ -2,18 +2,34 @@
 </script>
 
 <template>
-  <div class="slidev-layout flex flex-col h-full w-full p-8 space-y-8 justify-evenly">
+  <div class="slide-root">
     <TopBar v-if="$slots.title">
       <template #pageTitle>
         <slot name="title" />
       </template>
     </TopBar>
-
-    <div class="content">
+    <div class="slide-body">
       <slot name="body" />
     </div>
+    <BottomBar />
   </div>
-
-  <BottomBar>
-  </BottomBar>
 </template>
+
+<style scoped>
+.slide-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.slide-body {
+  position: absolute;
+  top: 42px;
+  bottom: 22px;
+  left: 0;
+  right: 0;
+  padding: 12px 36px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+</style>

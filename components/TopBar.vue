@@ -8,22 +8,50 @@ const logoWhite = new URL('../assets/logo-small-white.svg', import.meta.url).hre
 </script>
 
 <template>
-    <div class="top-bar flex flex-row space-x-8 items-end">
+    <div class="top-bar">
         <img :src="isDark ? logoWhite : logoDark"
-            class="w-16 ml-4" alt="Amarula Logo" />
+            class="logo" alt="Amarula Logo" />
 
-        <div class="w-full flex-col">
-            <div class="title text-3xl -my-2">
+        <div class="title-section">
+            <div class="title-text">
                 <slot name="pageTitle" />
             </div>
-            <div class="bg-accent divider rounded-sm"></div>
+            <div class="accent-bar" />
         </div>
     </div>
 </template>
 
 <style scoped>
-.divider {
-    width: 98%;
-    height: 4px;
+.top-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 42px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  padding: 0 14px;
+  z-index: 10;
+}
+.logo {
+  width: 40px;
+  flex-shrink: 0;
+}
+.title-section {
+  flex: 1;
+  min-width: 0;
+}
+.title-text {
+  font-size: 1.25rem;
+  line-height: 1.15;
+}
+.accent-bar {
+  width: 100%;
+  height: 3px;
+  background-color: #fdcb0e;
+  border-radius: 1.5px;
+  margin-top: 1px;
 }
 </style>
