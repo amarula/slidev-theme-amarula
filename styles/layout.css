@@ -26,3 +26,57 @@ html.dark .slidev-layout {
 .slidev-layout .mermaid {
   font-size: 13px;
 }
+
+/* ---- Tables ---- */
+.slidev-layout table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.slidev-layout th,
+.slidev-layout td {
+  border: 1px solid #888;
+  padding: 4px 10px;
+  text-align: left;
+}
+.slidev-layout th {
+  background-color: var(--amarula-orange-accent);
+  color: #1e1e1e;
+  font-weight: 600;
+}
+
+/* Dark-mode table overrides */
+html.dark .slidev-layout th,
+html.dark .slidev-layout td {
+  border-color: #666;
+}
+html.dark .slidev-layout th {
+  background-color: var(--amarula-orange-accent);
+  color: #1e1e1e;
+}
+
+/* ---- Lists ---- */
+.slidev-layout ul {
+  list-style: disc;
+  padding-left: 1.5em;
+}
+.slidev-layout ul ul {
+  list-style: circle;
+}
+.slidev-layout ul ul ul {
+  list-style: square;
+}
+.slidev-layout ol {
+  list-style: decimal;
+  padding-left: 1.5em;
+}
+.slidev-layout li {
+  margin-bottom: 0.15em;
+}
+/* preserve list markers inside grid/flex containers */
+.slidev-layout div ul,
+.slidev-layout div ol,
+.slidev-layout li ul,
+.slidev-layout li ol {
+  list-style: inherit;
+  padding-left: 1.5em;
+}

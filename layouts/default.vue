@@ -2,7 +2,7 @@
 </script>
 
 <template>
-  <div class="slide-root">
+  <div class="slidev-layout slide-root">
     <TopBar v-if="$slots.title">
       <template #pageTitle>
         <slot name="title" />
