@@ -31,8 +31,8 @@ const logoWhite = new URL('../assets/logo-small-white.svg', import.meta.url).hre
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 20px;
-  padding: 0 14px;
+  gap: 28px;
+  padding: 0 18px;
   z-index: 10;
 }
 .logo {
